@@ -1,0 +1,6 @@
+node_modules/
+data/
+test/
+config.yaml
+camoufox/
+.npm-cache/
